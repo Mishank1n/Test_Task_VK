@@ -1,0 +1,18 @@
+services:
+
+  tarantool:
+    image: tarantool/tarantool:3.2
+    container_name: tarantool
+    ports:
+      - "3301:3301"
+    volumes:
+      - ./core/grpc/src/main/java/mihail/kurenyshev/config/init.lua:/opt/tarantool/init.lua:ro
+      - tarantool_data:/var/lib/tarantool
+    healthcheck:
+      test: ["CMD", "tarantool", "-e", "box.info()"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  tarantool_data:

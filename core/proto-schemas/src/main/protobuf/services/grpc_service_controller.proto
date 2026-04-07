@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package mihail.kurenyshev.services;
+
+import "messages/grpc_service_messages.proto";
+
+option java_multiple_files = false;
+option java_package = "mihail.kurenyshev.controller";
+
+service GrpcController{
+  rpc Put(messages.PutRequest) returns (messages.PutResponse);
+  rpc Get(messages.GetRequest) returns (messages.GetResponse);
+  rpc Delete(messages.DeleteRequest) returns (messages.DeleteResponse);
+  rpc Range(messages.RangeRequest) returns (stream messages.RangeResponse);
+  rpc Count(messages.CountRequest) returns (messages.CountResponse);
+}
+

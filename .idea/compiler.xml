@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="proto-schemas" />
+        <module name="config-server" />
+        <module name="discovery-server" />
+        <module name="grpc" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="config" target="24" />
+      <module name="grps" target="21" />
+      <module name="proto" target="17" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="config-server" options="-parameters" />
+      <module name="core" options="" />
+      <module name="discovery-server" options="-parameters" />
+      <module name="grpc" options="-parameters" />
+      <module name="grps" options="-parameters" />
+      <module name="infra" options="" />
+      <module name="proto" options="-parameters" />
+      <module name="proto-schemas" options="-parameters" />
+    </option>
+  </component>
+</project>

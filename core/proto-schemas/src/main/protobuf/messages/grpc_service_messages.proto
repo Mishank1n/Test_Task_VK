@@ -1,0 +1,51 @@
+syntax = "proto3";
+
+package mihail.kurenyshev.messages;
+
+import "google/protobuf/wrappers.proto";
+
+option java_multiple_files = true;
+option java_package = "mihail.kurenyshev.data";
+
+message PutRequest {
+  string                    key   = 1;
+  google.protobuf.BytesValue value = 2; // не установлено = NULL
+}
+
+message PutResponse {
+  string                    key   = 1;
+  google.protobuf.BytesValue value = 2;
+}
+
+message GetRequest {
+  string key = 1;
+}
+
+message GetResponse {
+  bool                      found = 1;
+  google.protobuf.BytesValue value = 2; // не установлено = NULL в БД
+}
+
+message DeleteRequest {
+  string key = 1;
+}
+
+message DeleteResponse {
+  string key = 1;
+}
+
+message RangeRequest {
+  string key_since = 1;
+  string key_to    = 2;
+}
+
+message RangeResponse {
+  string                     key   = 1;
+  google.protobuf.BytesValue value = 2;
+}
+
+message CountRequest {}
+
+message CountResponse {
+  int64 count = 1;
+}

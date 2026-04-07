@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: grpc
+
+grpc:
+  server:
+    port: 50051
+
+tarantool:
+  host: localhost
+  port: 3301
+  user: user
+  password: password
+  connect-timeout-ms: 3000
+
+eureka:
+  client:
+    service-url:
+      default-zone: http://localhost:8761/eureka/
