@@ -5,9 +5,8 @@
 [![Java](https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.oracle.com/java/)
 [![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.3.4-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
 [![gRPC](https://img.shields.io/badge/gRPC-1.63-000000?style=for-the-badge&logo=grpc&logoColor=white)](https://grpc.io/)
-[![Tarantool](https://img.shields.io/badge/Tarantool-3.2-FFB800?style=for-the-badge&logo=linux&logoColor=white)](https://www.tarantool.io/)
+[![Tarantool java sdk](https://img.shields.io/badge/Tarantool_java_sdk-1.5.0-FFB800?style=for-the-badge&logo=linux&logoColor=white)](https://www.tarantool.io/)
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://docs.docker.com/compose/)
-[![License](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 
 ---
 
